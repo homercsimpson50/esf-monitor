@@ -1,0 +1,9 @@
+name: server
+description: ESF Monitor WebSocket server - streams macOS Endpoint Security events
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  path: ^1.9.0
